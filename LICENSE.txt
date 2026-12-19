@@ -1,0 +1,20 @@
+GRABWELL LICENSE
+
+Copyright (c) 2026 FrCarp. All rights reserved.
+
+1. You may install and use Grabwell and its browser extension free of charge, for private use and at work, on any
+   number of computers.
+
+2. You may not sell Grabwell, publish changed versions of it, or present it as your own.
+
+3. Grabwell contains software by others, each under its own license: see THIRD_PARTY_LICENSES.txt. Nothing here limits
+   the rights those licenses give you. In particular, you may replace the LGPL library pystray with your own version,
+   and examine how Grabwell works with it as far as needed to make and debug that change.
+
+4. Versions up to 1.12.0 were published under the GNU General Public License, version 3. Copies of those versions keep
+   that license.
+
+5. You are responsible for what you download, and for following each site's terms and your local law.
+
+6. GRABWELL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. AS FAR AS THE LAW ALLOWS, THE AUTHOR IS NOT LIABLE FOR
+   ANY DAMAGE THAT COMES FROM USING IT. Rights that consumers have by law, and that can't be excluded, are not affected.

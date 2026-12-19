@@ -1,0 +1,122 @@
+{
+ "name": {
+  "message": "Grabwell Integration"
+ },
+ "description": {
+  "message": "Send downloads, links and videos to the Grabwell download manager running on this computer."
+ },
+ "menuLink": {
+  "message": "Download with Grabwell"
+ },
+ "menuFile": {
+  "message": "Download this file with Grabwell"
+ },
+ "menuPage": {
+  "message": "Download video / playlist with Grabwell"
+ },
+ "notRunning": {
+  "message": "Grabwell is not running"
+ },
+ "notRunningTry": {
+  "message": "Grabwell is not running. Start it and try again."
+ },
+ "captureOff": {
+  "message": "Grabwell: download capture is off"
+ },
+ "off": {
+  "message": "off"
+ },
+ "checking": {
+  "message": "Checking..."
+ },
+ "connect": {
+  "message": "Connect to Grabwell"
+ },
+ "connected": {
+  "message": "Connected to Grabwell $1"
+ },
+ "notConnected": {
+  "message": "Not connected to Grabwell yet"
+ },
+ "capture": {
+  "message": "Capture downloads"
+ },
+ "overlay": {
+  "message": "Download button on videos"
+ },
+ "port": {
+  "message": "App port"
+ },
+ "hint": {
+  "message": "Right-click a link for \"Download with Grabwell\". On YouTube and other video sites, right-click the page for \"Download video / playlist\"."
+ },
+ "pairHelp": {
+  "message": "Click “Connect to Grabwell”, then Allow in the Grabwell window. This is needed once."
+ },
+ "types": {
+  "message": "Downloads of $1 file types (zip, exe, mp4, pdf, ...) go to Grabwell. Change the list in Grabwell: Options → File Types."
+ },
+ "startFirst": {
+  "message": "Start Grabwell, then open this again."
+ },
+ "clickAllow": {
+  "message": "Click Allow in the Grabwell window…"
+ },
+ "download": {
+  "message": "Download"
+ },
+ "reloaded": {
+  "message": "The Grabwell extension was reloaded. Refresh this page."
+ },
+ "noAnswer": {
+  "message": "Grabwell did not answer."
+ },
+ "foundPlayer": {
+  "message": "Found by Grabwell in this page's player"
+ },
+ "found": {
+  "message": "Found by Grabwell"
+ },
+ "readYtdlp": {
+  "message": "Read with the yt-dlp add-on"
+ },
+ "playlist": {
+  "message": "Playlist: $1 ($2 videos)"
+ },
+ "downloading": {
+  "message": "✓ Downloading $1 in Grabwell"
+ },
+ "wholeCount": {
+  "message": "Whole playlist ($1 videos)…"
+ },
+ "whole": {
+  "message": "Whole playlist…"
+ },
+ "opened": {
+  "message": "✓ Opened in Grabwell"
+ },
+ "more": {
+  "message": "More options…"
+ },
+ "filesFound": {
+  "message": "Video files found by Grabwell on this page"
+ },
+ "sent": {
+  "message": "✓ Sent to Grabwell"
+ },
+ "videoFile": {
+  "message": "Video file"
+ },
+ "looking": {
+  "message": "Looking for the video…"
+ },
+ "turnOn": {
+  "message": "Turn it on in Grabwell…"
+ },
+ "playFirst": {
+  "message": "Play the video for a few seconds, then click Download again: Grabwell will pick up the video stream from the player."
+ },
+ "tryAddon": {
+  "message": "Try the yt-dlp add-on…"
+ }
+}

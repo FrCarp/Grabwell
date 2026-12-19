@@ -1,0 +1,122 @@
+{
+ "name": {
+  "message": "Grabwell-Anbindung"
+ },
+ "description": {
+  "message": "Sendet Downloads, Links und Videos an den Download-Manager Grabwell auf diesem Computer."
+ },
+ "menuLink": {
+  "message": "Mit Grabwell herunterladen"
+ },
+ "menuFile": {
+  "message": "Diese Datei mit Grabwell herunterladen"
+ },
+ "menuPage": {
+  "message": "Video / Playlist mit Grabwell herunterladen"
+ },
+ "notRunning": {
+  "message": "Grabwell läuft nicht"
+ },
+ "notRunningTry": {
+  "message": "Grabwell läuft nicht. Starten Sie es und versuchen Sie es erneut."
+ },
+ "captureOff": {
+  "message": "Grabwell: Downloads werden nicht übernommen"
+ },
+ "off": {
+  "message": "aus"
+ },
+ "checking": {
+  "message": "Wird geprüft..."
+ },
+ "connect": {
+  "message": "Mit Grabwell verbinden"
+ },
+ "connected": {
+  "message": "Verbunden mit Grabwell $1"
+ },
+ "notConnected": {
+  "message": "Noch nicht mit Grabwell verbunden"
+ },
+ "capture": {
+  "message": "Downloads übernehmen"
+ },
+ "overlay": {
+  "message": "Download-Knopf auf Videos"
+ },
+ "port": {
+  "message": "Port der App"
+ },
+ "hint": {
+  "message": "Rechtsklick auf einen Link für „Mit Grabwell herunterladen“. Auf YouTube und anderen Videoseiten: Rechtsklick auf die Seite für „Video / Playlist herunterladen“."
+ },
+ "pairHelp": {
+  "message": "Klicken Sie auf „Mit Grabwell verbinden“ und dann im Grabwell-Fenster auf „Erlauben“. Das ist nur einmal nötig."
+ },
+ "types": {
+  "message": "Downloads von $1 Dateitypen (zip, exe, mp4, pdf ...) gehen an Grabwell. Die Liste ändern Sie in Grabwell: Optionen → Dateitypen."
+ },
+ "startFirst": {
+  "message": "Starten Sie Grabwell und öffnen Sie dies erneut."
+ },
+ "clickAllow": {
+  "message": "Klicken Sie im Grabwell-Fenster auf „Erlauben“…"
+ },
+ "download": {
+  "message": "Herunterladen"
+ },
+ "reloaded": {
+  "message": "Die Grabwell-Erweiterung wurde neu geladen. Aktualisieren Sie diese Seite."
+ },
+ "noAnswer": {
+  "message": "Grabwell hat nicht geantwortet."
+ },
+ "foundPlayer": {
+  "message": "Von Grabwell im Player dieser Seite gefunden"
+ },
+ "found": {
+  "message": "Von Grabwell gefunden"
+ },
+ "readYtdlp": {
+  "message": "Mit dem yt-dlp-Add-on gelesen"
+ },
+ "playlist": {
+  "message": "Playlist: $1 ($2 Videos)"
+ },
+ "downloading": {
+  "message": "✓ $1 wird in Grabwell heruntergeladen"
+ },
+ "wholeCount": {
+  "message": "Ganze Playlist ($1 Videos)…"
+ },
+ "whole": {
+  "message": "Ganze Playlist…"
+ },
+ "opened": {
+  "message": "✓ In Grabwell geöffnet"
+ },
+ "more": {
+  "message": "Weitere Optionen…"
+ },
+ "filesFound": {
+  "message": "Von Grabwell auf dieser Seite gefundene Videodateien"
+ },
+ "sent": {
+  "message": "✓ An Grabwell gesendet"
+ },
+ "videoFile": {
+  "message": "Videodatei"
+ },
+ "looking": {
+  "message": "Video wird gesucht…"
+ },
+ "turnOn": {
+  "message": "In Grabwell einschalten…"
+ },
+ "playFirst": {
+  "message": "Spielen Sie das Video einige Sekunden ab und klicken Sie erneut auf „Herunterladen“: Grabwell übernimmt den Stream aus dem Player."
+ },
+ "tryAddon": {
+  "message": "yt-dlp-Add-on versuchen…"
+ }
+}

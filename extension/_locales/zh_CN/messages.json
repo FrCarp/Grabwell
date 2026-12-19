@@ -1,0 +1,122 @@
+{
+ "name": {
+  "message": "Grabwell 集成"
+ },
+ "description": {
+  "message": "将下载、链接和视频发送到本机上运行的 Grabwell 下载管理器。"
+ },
+ "menuLink": {
+  "message": "使用 Grabwell 下载"
+ },
+ "menuFile": {
+  "message": "使用 Grabwell 下载此文件"
+ },
+ "menuPage": {
+  "message": "使用 Grabwell 下载视频 / 播放列表"
+ },
+ "notRunning": {
+  "message": "Grabwell 未运行"
+ },
+ "notRunningTry": {
+  "message": "Grabwell 未运行。请启动后重试。"
+ },
+ "captureOff": {
+  "message": "Grabwell：下载接管已关闭"
+ },
+ "off": {
+  "message": "关"
+ },
+ "checking": {
+  "message": "正在检查..."
+ },
+ "connect": {
+  "message": "连接到 Grabwell"
+ },
+ "connected": {
+  "message": "已连接到 Grabwell $1"
+ },
+ "notConnected": {
+  "message": "尚未连接到 Grabwell"
+ },
+ "capture": {
+  "message": "接管下载"
+ },
+ "overlay": {
+  "message": "在视频上显示下载按钮"
+ },
+ "port": {
+  "message": "应用端口"
+ },
+ "hint": {
+  "message": "右键点击链接可“使用 Grabwell 下载”。在 YouTube 等视频网站上，右键点击页面可“下载视频 / 播放列表”。"
+ },
+ "pairHelp": {
+  "message": "点击“连接到 Grabwell”，然后在 Grabwell 窗口中点击“允许”。只需操作一次。"
+ },
+ "types": {
+  "message": "$1 种文件类型（zip、exe、mp4、pdf 等）的下载会交给 Grabwell。可在 Grabwell 的“选项 → 文件类型”中更改。"
+ },
+ "startFirst": {
+  "message": "请启动 Grabwell，然后重新打开此处。"
+ },
+ "clickAllow": {
+  "message": "请在 Grabwell 窗口中点击“允许”…"
+ },
+ "download": {
+  "message": "下载"
+ },
+ "reloaded": {
+  "message": "Grabwell 扩展已重新加载。请刷新此页面。"
+ },
+ "noAnswer": {
+  "message": "Grabwell 没有响应。"
+ },
+ "foundPlayer": {
+  "message": "Grabwell 在此页面的播放器中找到"
+ },
+ "found": {
+  "message": "由 Grabwell 找到"
+ },
+ "readYtdlp": {
+  "message": "由 yt-dlp 附加组件读取"
+ },
+ "playlist": {
+  "message": "播放列表：$1（$2 个视频）"
+ },
+ "downloading": {
+  "message": "✓ 正在 Grabwell 中下载 $1"
+ },
+ "wholeCount": {
+  "message": "整个播放列表（$1 个视频）…"
+ },
+ "whole": {
+  "message": "整个播放列表…"
+ },
+ "opened": {
+  "message": "✓ 已在 Grabwell 中打开"
+ },
+ "more": {
+  "message": "更多选项…"
+ },
+ "filesFound": {
+  "message": "Grabwell 在此页面找到的视频文件"
+ },
+ "sent": {
+  "message": "✓ 已发送到 Grabwell"
+ },
+ "videoFile": {
+  "message": "视频文件"
+ },
+ "looking": {
+  "message": "正在查找视频…"
+ },
+ "turnOn": {
+  "message": "在 Grabwell 中开启…"
+ },
+ "playFirst": {
+  "message": "请播放视频几秒钟，然后再次点击“下载”：Grabwell 将从播放器获取视频流。"
+ },
+ "tryAddon": {
+  "message": "尝试 yt-dlp 附加组件…"
+ }
+}

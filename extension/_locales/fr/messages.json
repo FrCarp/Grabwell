@@ -1,0 +1,122 @@
+{
+ "name": {
+  "message": "Intégration Grabwell"
+ },
+ "description": {
+  "message": "Envoie les téléchargements, liens et vidéos au gestionnaire de téléchargements Grabwell de cet ordinateur."
+ },
+ "menuLink": {
+  "message": "Télécharger avec Grabwell"
+ },
+ "menuFile": {
+  "message": "Télécharger ce fichier avec Grabwell"
+ },
+ "menuPage": {
+  "message": "Télécharger la vidéo / playlist avec Grabwell"
+ },
+ "notRunning": {
+  "message": "Grabwell n'est pas lancé"
+ },
+ "notRunningTry": {
+  "message": "Grabwell n'est pas lancé. Démarrez-le, puis réessayez."
+ },
+ "captureOff": {
+  "message": "Grabwell : la capture des téléchargements est désactivée"
+ },
+ "off": {
+  "message": "off"
+ },
+ "checking": {
+  "message": "Vérification..."
+ },
+ "connect": {
+  "message": "Se connecter à Grabwell"
+ },
+ "connected": {
+  "message": "Connecté à Grabwell $1"
+ },
+ "notConnected": {
+  "message": "Pas encore connecté à Grabwell"
+ },
+ "capture": {
+  "message": "Capturer les téléchargements"
+ },
+ "overlay": {
+  "message": "Bouton de téléchargement sur les vidéos"
+ },
+ "port": {
+  "message": "Port de l'application"
+ },
+ "hint": {
+  "message": "Clic droit sur un lien pour « Télécharger avec Grabwell ». Sur YouTube et d'autres sites vidéo, clic droit sur la page pour « Télécharger la vidéo / playlist »."
+ },
+ "pairHelp": {
+  "message": "Cliquez sur « Se connecter à Grabwell », puis sur Autoriser dans la fenêtre de Grabwell. Une seule fois suffit."
+ },
+ "types": {
+  "message": "Les téléchargements de $1 types de fichiers (zip, exe, mp4, pdf...) sont confiés à Grabwell. Modifiez la liste dans Grabwell : Options → Types de fichiers."
+ },
+ "startFirst": {
+  "message": "Démarrez Grabwell, puis rouvrez ceci."
+ },
+ "clickAllow": {
+  "message": "Cliquez sur Autoriser dans la fenêtre de Grabwell…"
+ },
+ "download": {
+  "message": "Télécharger"
+ },
+ "reloaded": {
+  "message": "L'extension Grabwell a été rechargée. Actualisez cette page."
+ },
+ "noAnswer": {
+  "message": "Grabwell n'a pas répondu."
+ },
+ "foundPlayer": {
+  "message": "Trouvé par Grabwell dans le lecteur de cette page"
+ },
+ "found": {
+  "message": "Trouvé par Grabwell"
+ },
+ "readYtdlp": {
+  "message": "Lu avec le module yt-dlp"
+ },
+ "playlist": {
+  "message": "Playlist : $1 ($2 vidéos)"
+ },
+ "downloading": {
+  "message": "✓ Téléchargement de $1 dans Grabwell"
+ },
+ "wholeCount": {
+  "message": "Playlist entière ($1 vidéos)…"
+ },
+ "whole": {
+  "message": "Playlist entière…"
+ },
+ "opened": {
+  "message": "✓ Ouvert dans Grabwell"
+ },
+ "more": {
+  "message": "Plus d'options…"
+ },
+ "filesFound": {
+  "message": "Fichiers vidéo trouvés par Grabwell sur cette page"
+ },
+ "sent": {
+  "message": "✓ Envoyé à Grabwell"
+ },
+ "videoFile": {
+  "message": "Fichier vidéo"
+ },
+ "looking": {
+  "message": "Recherche de la vidéo…"
+ },
+ "turnOn": {
+  "message": "L'activer dans Grabwell…"
+ },
+ "playFirst": {
+  "message": "Lancez la vidéo quelques secondes, puis cliquez à nouveau sur Télécharger : Grabwell captera le flux du lecteur."
+ },
+ "tryAddon": {
+  "message": "Essayer le module yt-dlp…"
+ }
+}
