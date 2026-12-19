@@ -8,14 +8,19 @@ and a speed limit. It's in English, Spanish, Portuguese, French, German and Simp
 ## Browser extension
 
 The optional extension lets Grabwell take over downloads from Chrome, Edge and Brave, and adds a Download button to
-videos. Grabwell brings it along: in Grabwell, choose **Help → Install the browser extension**. Then:
+videos.
 
-1. Open `chrome://extensions` (or `edge://extensions`, `brave://extensions`).
-2. Turn on **Developer mode**.
-3. Click **Load unpacked** and choose the folder.
-4. Click **Allow** when Grabwell asks to connect.
+1. **[Download Grabwell-extension.zip](https://github.com/FrCarp/Grabwell/raw/main/Grabwell-extension.zip)**.
+2. In your Downloads folder, right-click the file and choose **Extract All**.
+3. Open `chrome://extensions` in your browser (it works in Edge and Brave too).
+4. Turn on **Developer mode**.
+5. Click **Load unpacked** and choose the folder you extracted. Keep that folder: the browser needs it.
+6. Click **Allow** when Grabwell asks to connect.
 
-The same files are in the [extension](extension) folder here.
+Shortcut: Grabwell already brought a copy of these files. **Help → Install the browser extension** in the app shows where it
+is; choose that folder in step 5.
+
+The extension's code is in the [extension](extension) folder.
 
 ## Privacy
 
