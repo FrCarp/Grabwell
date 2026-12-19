@@ -1,6 +1,6 @@
 GRABWELL LICENSE
 
-Copyright (c) 2026 FrCarp. All rights reserved.
+Copyright (c) 2026 Pocketknack. All rights reserved.
 
 1. You may install and use Grabwell and its browser extension free of charge, for private use and at work, on any
    number of computers.
