@@ -3,9 +3,11 @@ GRABWELL LICENSE
 Copyright (c) 2026 Pocketknack. All rights reserved.
 
 1. You may install and use Grabwell and its browser extension free of charge, for private use and at work, on any
-   number of computers.
+   number of computers. Grabwell shows ads. Removing them costs money: the Microsoft Store shows the price, takes the
+   payment and handles refunds, under its own terms.
 
-2. You may not sell Grabwell, publish changed versions of it, or present it as your own.
+2. You may not sell Grabwell, publish changed versions of it, present it as your own, or get around the payment for
+   removing the ads.
 
 3. Grabwell contains software by others, each under its own license: see THIRD_PARTY_LICENSES.txt. Nothing here limits
    the rights those licenses give you. In particular, you may replace the LGPL library pystray with your own version,

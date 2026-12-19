@@ -1,7 +1,7 @@
 # Grabwell
 
 Grabwell is a free download manager for Windows: several connections per file, pause and resume, a queue, a scheduler
-and a speed limit. It's in English, Spanish, Portuguese, French, German and Simplified Chinese.
+and a speed limit. It shows ads, which you can pay to remove. It's in English, Spanish, Portuguese, French, German and Simplified Chinese.
 
 **Coming soon to the Microsoft Store.**
 

@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "__MSG_name__",
   "default_locale": "en",
-  "version": "1.15.0",
+  "version": "1.16.0",
   "description": "__MSG_description__",
   "permissions": ["downloads", "contextMenus", "storage", "cookies", "webRequest", "webNavigation"],
   "host_permissions": ["<all_urls>"],
