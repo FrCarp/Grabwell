@@ -24,6 +24,7 @@ Delete a download from the list, or delete the folder, to remove this informatio
   what the cards show. The request contains nothing about you or your downloads. Like any web server, GitHub sees your
   IP address ([GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)).
 - **YouTube and other video sites**, only if you turn on the yt-dlp add-on and give Grabwell a link to them.
+- **Windows' installer (winget)**, only if you choose Install ffmpeg: it downloads that program from its publisher.
 
 ## Ads: the sponsor cards
 
